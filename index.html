@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Japan Trip 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Zen+Old+Mincho:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'muji-gray': '#F2F0EB',
+                        'muji-brown': '#7F7872',
+                        'muji-red': '#AF231C',
+                        'muji-text': '#333333',
+                        'muji-card': '#FFFFFF',
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans TC', 'sans-serif'],
+                        serif: ['Zen Old Mincho', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #F2F0EB; color: #333333; -webkit-tap-highlight-color: transparent; }
+        .tab-content { display: none; animation: fadeIn 0.3s ease-in-out; }
+        .tab-content.active { display: block; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .sticky-nav { box-shadow: 0 -2px 10px rgba(0,0,0,0.05); }
+        .btn-muji { transition: all 0.2s; border: 1px solid #7F7872; }
+        .btn-muji:active { transform: scale(0.98); background-color: #7F7872; color: white; }
+    </style>
+</head>
+<body class="pb-24 font-sans">
+
+    <header class="bg-white p-6 pt-12 border-b border-gray-200">
+        <h1 class="text-2xl font-serif font-bold tracking-widest text-muji-text">日本冬日紀行</h1>
+        <p class="text-sm text-muji-brown mt-1">1/17 - 1/25 Kyoto • Takayama • Nagoya</p>
+    </header>
+
+    <main id="main-content" class="px-4 py-6">
+        
+        <section id="plan" class="tab-content active">
+            <div class="bg-muji-red text-white p-5 rounded-xl shadow-sm mb-6">
+                <div class="flex justify-between items-center mb-3">
+                    <span class="text-xs font-bold tracking-widest uppercase">Flight Info</span>
+                    <i class="fas fa-plane"></i>
+                </div>
+                <div class="space-y-3 text-sm">
+                    <div class="border-l-2 border-white/30 pl-3">
+                        <p class="font-bold">1/17 07:30 TPE (T1) → 11:00 KIX</p>
+                        <p class="opacity-90 text-xs">泰國越捷 VZ566</p>
+                    </div>
+                    <div class="border-l-2 border-white/30 pl-3">
+                        <p class="font-bold">1/25 19:40 NGO → 22:15 TPE</p>
+                        <p class="opacity-90 text-xs">台灣虎航 IT207</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="itinerary-list" class="space-y-8">
+                <div class="relative pl-8 border-l border-muji-brown/30">
+                    <div class="absolute -left-1.5 top-0 w-3 h-3 bg-muji-brown rounded-full"></div>
+                    <h3 class="font-serif font-bold text-lg mb-3">DAY 1 (1/17) 京都</h3>
+                    <div class="space-y-4">
+                        <div class="bg-white p-4 rounded-lg shadow-sm">
+                            <span class="text-xs text-muji-red font-bold">重要</span>
+                            <p class="text-sm">搭乘 HARUKA 抵達京都車站 Check-in</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm">
+                            <p class="text-sm font-bold mb-2">午餐：麵匠 taka 松</p>
+                            <p class="text-xs text-gray-500 mb-3">新風館周邊逛街 (TF, Beams, 201 LAB)</p>
+                            <div class="flex gap-2">
+                                <a href="https://www.google.com/maps/search/麵匠+taka+松" class="text-[10px] btn-muji px-2 py-1 rounded">MAP</a>
+                            </div>
+                        </div>
+                        <div class="bg-muji-gray p-4 rounded-lg border border-dashed border-muji-brown">
+                            <p class="text-sm font-bold text-muji-red">18:30 晚餐：YAKINIKU KINOE (已訂位)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative pl-8 border-l border-muji-brown/30">
+                    <div class="absolute -left-1.5 top-0 w-3 h-3 bg-muji-brown rounded-full"></div>
+                    <h3 class="font-serif font-bold text-lg mb-3">DAY 2 (1/18) 洛北探險</h3>
+                    <div class="space-y-4">
+                        <div class="bg-white p-4 rounded-lg shadow-sm">
+                            <p class="text-sm">下鴨神社 & 貴船神社</p>
+                            <p class="text-xs text-gray-400 mt-2 italic">必吃：Kamo Mitarashi Chaya 糰子</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center py-4 text-gray-400 text-xs italic">更多行程請於系統中查看</div>
+            </div>
+        </section>
+
+        <section id="guide" class="tab-content">
+            <h2 class="font-serif text-xl mb-6 border-b border-muji-brown/20 pb-2">深度導覽</h2>
+            
+            <div class="space-y-8">
+                <article class="bg-white overflow-hidden rounded-xl shadow-sm">
+                    <div class="p-5">
+                        <h3 class="font-serif text-lg font-bold mb-2">白川鄉：合掌造之美</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                            合掌造（合掌造り）是日本一種特殊的民宅形式，特色是陡峭的茅草屋頂，看起來像雙手合十。這是為了應對當地嚴冬的厚重積雪。
+                        </p>
+                        <div class="h-48 w-full bg-gray-100 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <iframe width="100%" height="100%" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://www.openstreetmap.org/export/embed.html?bbox=136.88,36.25,136.92,36.28&layer=mapnik"></iframe>
+                        </div>
+                        <div class="bg-muji-gray p-3 rounded text-xs text-muji-brown">
+                            <i class="fas fa-lightbulb mr-1"></i> 冷知識：屋頂每 30-40 年需要全村協力更換一次茅草，稱為「結 (Yui)」。
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="wallet" class="tab-content">
+            <div class="bg-white p-6 rounded-2xl shadow-sm mb-6">
+                <h3 class="text-xs font-bold text-muji-brown mb-4 tracking-widest uppercase">Quick Converter (JPY → TWD)</h3>
+                <div class="flex flex-col gap-4">
+                    <div class="flex items-end gap-2">
+                        <div class="flex-1">
+                            <label class="text-[10px] text-gray-400">輸入金額或算式 (如 1500+200)</label>
+                            <input id="calc-input" type="text" placeholder="0" class="w-full text-2xl font-light border-b border-gray-200 py-1 focus:outline-none focus:border-muji-brown">
+                        </div>
+                        <button onclick="calculateExchange()" class="bg-muji-brown text-white px-4 py-2 rounded-lg text-sm">換算</button>
+                    </div>
+                    <div class="bg-muji-gray p-4 rounded-xl flex justify-between items-center">
+                        <span class="text-sm font-medium">預估台幣</span>
+                        <span id="calc-result" class="text-xl font-bold text-muji-red">NT$ 0</span>
+                    </div>
+                    <div class="flex gap-2 items-center text-[10px] text-gray-400">
+                        <span>匯率設定:</span>
+                        <input id="rate-setting" type="number" value="0.21" step="0.001" class="w-16 border-b border-gray-200 text-center">
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl shadow-sm mb-6">
+                <h3 class="text-sm font-bold mb-4">新增消費</h3>
+                <div class="space-y-4">
+                    <input id="expense-item" type="text" placeholder="品項名稱" class="w-full p-2 border border-gray-100 rounded bg-gray-50 text-sm">
+                    <input id="expense-amount" type="number" placeholder="日幣金額" class="w-full p-2 border border-gray-100 rounded bg-gray-50 text-sm">
+                    <div class="flex items-center gap-2">
+                        <label class="flex-1 flex items-center justify-center border-2 border-dashed border-gray-200 rounded-lg py-3 cursor-pointer hover:bg-gray-50">
+                            <i class="fas fa-camera text-gray-400 mr-2"></i>
+                            <span class="text-xs text-gray-400" id="file-name">拍攝收據</span>
+                            <input type="file" id="expense-img" accept="image/*" class="hidden" onchange="handleImage(this)">
+                        </label>
+                        <button onclick="addExpense()" class="bg-muji-text text-white px-6 py-3 rounded-lg text-sm font-bold">儲存</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="expense-list" class="space-y-3 text-sm">
+                </div>
+        </section>
+
+        <section id="lists" class="tab-content">
+            <h2 class="font-serif text-xl mb-4">個人備忘錄</h2>
+            <div class="bg-white p-4 rounded-xl shadow-sm mb-4">
+                <textarea id="memo-input" rows="4" class="w-full p-2 border border-gray-100 rounded-lg text-sm focus:outline-none" placeholder="輸入記事內容...網址會自動轉連結"></textarea>
+                <button onclick="saveMemo()" class="w-full mt-3 bg-muji-brown text-white py-2 rounded-lg text-sm">新增備忘</button>
+            </div>
+            <div id="memo-list" class="space-y-3"></div>
+        </section>
+
+        <section id="info" class="tab-content">
+            <div class="space-y-6 text-sm">
+                <div class="bg-white p-5 rounded-xl">
+                    <h3 class="font-bold mb-3 border-l-4 border-muji-red pl-2">緊急聯絡聯絡</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li class="flex justify-between"><span>警察局</span><span class="font-bold text-muji-red">110</span></li>
+                        <li class="flex justify-between"><span>救護車</span><span class="font-bold text-muji-red">119</span></li>
+                        <li class="flex justify-between"><span>台北駐日代表處</span><span>03-3280-7811</span></li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white p-5 rounded-xl">
+                    <h3 class="font-bold mb-3 border-l-4 border-muji-brown pl-2">常用連結</h3>
+                    <div class="grid grid-cols-2 gap-3">
+                        <a href="https://www.jma.go.jp/jma/index.html" class="p-3 bg-muji-gray rounded text-center block">日本氣象廳</a>
+                        <a href="https://www.ekispert.jp/" class="p-3 bg-muji-gray rounded text-center block">乘換案內</a>
+                    </div>
+                </div>
+
+                <div class="bg-white p-5 rounded-xl">
+                    <h3 class="font-bold mb-3 border-l-4 border-muji-brown pl-2">旅行禁忌</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-600">
+                        <li>不可攜帶肉製品回台</li>
+                        <li>日本搭電車請保持安靜</li>
+                        <li>進入室內注意是否需脫鞋</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <nav class="fixed bottom-0 left-0 right-0 bg-white/90 backdrop-blur-md border-t border-gray-200 flex justify-around items-center py-3 px-2 sticky-nav">
+        <button onclick="showTab('plan')" class="nav-btn flex flex-col items-center gap-1 text-muji-red" data-id="plan">
+            <i class="fas fa-calendar-alt text-lg"></i>
+            <span class="text-[10px]">PLAN</span>
+        </button>
+        <button onclick="showTab('guide')" class="nav-btn flex flex-col items-center gap-1 text-gray-400" data-id="guide">
+            <i class="fas fa-map-marked-alt text-lg"></i>
+            <span class="text-[10px]">GUIDE</span>
+        </button>
+        <button onclick="showTab('wallet')" class="nav-btn flex flex-col items-center gap-1 text-gray-400" data-id="wallet">
+            <i class="fas fa-wallet text-lg"></i>
+            <span class="text-[10px]">WALLET</span>
+        </button>
+        <button onclick="showTab('lists')" class="nav-btn flex flex-col items-center gap-1 text-gray-400" data-id="lists">
+            <i class="fas fa-list-ul text-lg"></i>
+            <span class="text-[10px]">LISTS</span>
+        </button>
+        <button onclick="showTab('info')" class="nav-btn flex flex-col items-center gap-1 text-gray-400" data-id="info">
+            <i class="fas fa-info-circle text-lg"></i>
+            <span class="text-[10px]">INFO</span>
+        </button>
+    </nav>
+
+    <script>
+        // --- 核心導航邏輯 ---
+        function showTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
+            document.getElementById(tabId).classList.add('active');
+            
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('text-muji-red');
+                btn.classList.add('text-gray-400');
+                if(btn.dataset.id === tabId) {
+                    btn.classList.remove('text-gray-400');
+                    btn.classList.add('text-muji-red');
+                }
+            });
+            window.scrollTo(0, 0);
+        }
+
+        // --- 記帳功能邏輯 ---
+        let expenses = JSON.parse(localStorage.getItem('expenses')) || [];
+        let currentImageBase64 = "";
+
+        function handleImage(input) {
+            const file = input.files[0];
+            if (!file) return;
+            document.getElementById('file-name').innerText = "已選取圖片";
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const img = new Image();
+                img.onload = function() {
+                    const canvas = document.createElement('canvas');
+                    const ctx = canvas.getContext('2d');
+                    // 縮圖處理
+                    const maxWidth = 300;
+                    const scale = maxWidth / img.width;
+                    canvas.width = maxWidth;
+                    canvas.height = img.height * scale;
+                    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+                    currentImageBase64 = canvas.toDataURL('image/jpeg', 0.7);
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function addExpense() {
+            const item = document.getElementById('expense-item').value;
+            const amount = document.getElementById('expense-amount').value;
+            const rate = parseFloat(document.getElementById('rate-setting').value);
+
+            if (!item || !amount) return alert("請輸入項目與金額");
+
+            const newExpense = {
+                id: Date.now(),
+                item,
+                amount: parseFloat(amount),
+                twd: Math.round(amount * rate),
+                img: currentImageBase64,
+                date: new Date().toLocaleDateString()
+            };
+
+            expenses.unshift(newExpense);
+            localStorage.setItem('expenses', JSON.stringify(expenses));
+            renderExpenses();
+            
+            // Clear fields
+            document.getElementById('expense-item').value = "";
+            document.getElementById('expense-amount').value = "";
+            document.getElementById('expense-img').value = "";
+            document.getElementById('file-name').innerText = "拍攝收據";
+            currentImageBase64 = "";
+        }
+
+        function renderExpenses() {
+            const list = document.getElementById('expense-list');
+            list.innerHTML = expenses.map(ex => `
+                <div class="bg-white p-3 rounded-lg flex items-center gap-3 shadow-sm">
+                    ${ex.img ? `<img src="${ex.img}" class="w-12 h-12 object-cover rounded">` : `<div class="w-12 h-12 bg-gray-100 flex items-center justify-center rounded text-gray-300"><i class="fas fa-receipt"></i></div>`}
+                    <div class="flex-1">
+                        <div class="font-bold">${ex.item}</div>
+                        <div class="text-[10px] text-gray-400">${ex.date}</div>
+                    </div>
+                    <div class="text-right">
+                        <div class="font-bold text-muji-text">¥${ex.amount.toLocaleString()}</div>
+                        <div class="text-[10px] text-muji-brown">NT$ ${ex.twd.toLocaleString()}</div>
+                    </div>
+                    <button onclick="deleteExpense(${ex.id})" class="text-gray-300 ml-2"><i class="fas fa-times"></i></button>
+                </div>
+            `).join('');
+        }
+
+        function deleteExpense(id) {
+            expenses = expenses.filter(ex => ex.id !== id);
+            localStorage.setItem('expenses', JSON.stringify(expenses));
+            renderExpenses();
+        }
+
+        // --- 計算機功能 ---
+        function calculateExchange() {
+            const input = document.getElementById('calc-input').value;
+            const rate = parseFloat(document.getElementById('rate-setting').value);
+            try {
+                // 安全的計算簡單算式
+                const jpy = Function('"use strict";return (' + input + ')')();
+                const twd = Math.round(jpy * rate);
+                document.getElementById('calc-result').innerText = `NT$ ${twd.toLocaleString()}`;
+            } catch (e) {
+                alert("算式格式錯誤");
+            }
+        }
+
+        // --- 備忘錄功能 ---
+        function saveMemo() {
+            const input = document.getElementById('memo-input');
+            if (!input.value) return;
+            const memos = JSON.parse(localStorage.getItem('memos')) || [];
+            memos.unshift({ id: Date.now(), text: input.value });
+            localStorage.setItem('memos', JSON.stringify(memos));
+            input.value = "";
+            renderMemos();
+        }
+
+        function renderMemos() {
+            const list = document.getElementById('memo-list');
+            const memos = JSON.parse(localStorage.getItem('memos')) || [];
+            list.innerHTML = memos.map(m => {
+                const linkedText = m.text.replace(/(https?:\/\/[^\s]+)/g, '<a href="$1" target="_blank" class="inline-block mt-2 bg-muji-brown text-white text-[10px] px-2 py-1 rounded">開啟連結 <i class="fas fa-external-link-alt"></i></a>');
+                return `
+                    <div class="bg-white p-4 rounded-lg shadow-sm relative group">
+                        <div class="text-sm whitespace-pre-wrap">${linkedText}</div>
+                        <button onclick="deleteMemo(${m.id})" class="absolute top-2 right-2 text-gray-200 hover:text-red-400"><i class="fas fa-trash-alt"></i></button>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function deleteMemo(id) {
+            let memos = JSON.parse(localStorage.getItem('memos')) || [];
+            memos = memos.filter(m => m.id !== id);
+            localStorage.setItem('memos', JSON.stringify(memos));
+            renderMemos();
+        }
+
+        // 初始化
+        window.onload = () => {
+            renderExpenses();
+            renderMemos();
+        };
+    </script>
+</body>
+</html>
+
